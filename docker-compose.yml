@@ -1,0 +1,6 @@
+services:
+  book-management:
+    build: .
+    container_name: book-management
+    ports:
+      - "8082:8080"
